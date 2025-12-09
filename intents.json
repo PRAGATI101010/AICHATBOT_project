@@ -1,0 +1,75 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "namaste", "good morning", "good evening"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?"]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "good night", "talk to you later"],
+      "responses": ["Goodbye!", "See you soon!", "Have a great day!"]
+    },
+
+    {
+      "tag": "thankyou",
+      "patterns": ["thank you", "thanks", "thanks a lot", "shukriya"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+
+    {
+      "tag": "college_info",
+      "patterns": ["college timing", "timing kya h", "when college starts", "what are college hours"],
+      "responses": ["College timing is 9 AM to 4 PM."]
+    },
+
+    {
+      "tag": "courses",
+      "patterns": ["available courses", "which courses are offered", "courses list", "btech courses"],
+      "responses": ["We offer B.Tech, M.Tech, BCA, MCA, BBA, MBA, and Diploma programs."]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": ["fees kitni h", "course fee", "what is btech fee", "fee structure"],
+      "responses": ["B.Tech yearly fee is around ₹85,000. For other courses, visit the official site."]
+    },
+
+    {
+      "tag": "admission",
+      "patterns": ["admission kaise hoga", "how to take admission", "admission process", "register for admission"],
+      "responses": ["To apply for admission, fill out the online form and upload required documents."]
+    },
+
+    {
+      "tag": "library",
+      "patterns": ["library timing", "library kab open hoti h", "study room info"],
+      "responses": ["Library is open from 9 AM to 6 PM on all working days."]
+    },
+
+    {
+      "tag": "hostel",
+      "patterns": ["hostel facility", "hostel fees", "hostel available", "girls hostel"],
+      "responses": ["Yes, hostel facilities are available for both boys and girls."]
+    },
+
+    {
+      "tag": "canteen",
+      "patterns": ["canteen", "food court", "mess timing", "cafeteria"],
+      "responses": ["The college canteen is open from 9 AM to 5 PM."]
+    },
+
+    {
+      "tag": "location",
+      "patterns": ["college location", "where is college", "address"],
+      "responses": ["The college is located in Moradabad, Uttar Pradesh."]
+    },
+
+    {
+      "tag": "attendance",
+      "patterns": ["attendance rule", "minimum attendance", "attendance kitni chahiye"],
+      "responses": ["Minimum 75% attendance is required to appear in exams."]
+    }
+  ]
+}
